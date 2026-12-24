@@ -3,7 +3,7 @@
 
 package:
   name: r-summarytools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 457dbe0c2dd263d534a60290564ee4ba8e58f01c811c259a8751646fd653ed80
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
